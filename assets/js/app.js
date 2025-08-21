@@ -33,12 +33,12 @@ try{
     handleError(err);
   }
 
-
 }
 
 function handleError(err) {
   console.log('OH NO!');
   console.log(err);
+  // Asigna el mensaje de error al elemento de nombre para que el usuario lo vea
   n.textContent = `Algo salió mal: ${err}`
 }
 
